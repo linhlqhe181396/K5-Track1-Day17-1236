@@ -90,8 +90,55 @@
 | 6 | Gợi ý người nhận và số tiền dựa trên lịch sử giao dịch | AI |
 | 7 | Trích xuất thông tin thanh toán từ tin nhắn hoặc hình ảnh do người dùng cung cấp | AI |
 
+## 3. Conversation Guide (Phiên bản chuẩn bị cho Chặng 3)
+
+> *Lưu ý: Đây là bản nháp chuẩn bị trước phỏng vấn (kết quả Chặng 2). Sau khi hoàn thành Chặng 3, nhóm sẽ cập nhật các chỉnh sửa thực tế vào mục 3.3.*
+
+### 3.1. Big 3 — Ba điều quan trọng nhất cần học
+
+| STT | Điều cần học (Gắn với Evidence Map & Giả thuyết A/B) | Evidence cần tìm | Điều gì khiến nhóm xem lại giả thuyết? |
+| :--- | :--- | :--- | :--- |
+| 1 | **Bối cảnh thực tế & Ma sát thao tác (Situation & Pain A):** Khi chuyển tiền cho bạn bè/người thân (đặc biệt lúc đang bận hoặc cần trả ngay), việc tìm người nhận và nhập thông tin thủ công có thực sự gây mất công sức hay gián đoạn không? | Người dùng kể được một giao dịch gần đây có trình tự thao tác cụ thể, chỉ ra được bước tốn thời gian/khó chịu khi đã biết rõ người nhận và số tiền. | Bối cảnh bận rộn hiếm khi xảy ra; hoặc người dùng thao tác rất nhanh gọn (nhờ danh sách gần đây, quét QR, lưu mẫu) và không thấy bất tiện đáng kể. |
+| 2 | **Workaround & Hậu quả thực tế (Workaround & Consequence):** Người dùng đã phải dùng cách lách nào để giảm thao tác, và việc vướng mắc này đã từng dẫn đến hậu quả gì (trì hoãn, bỏ dở, bị nhắc nợ)? | Hành vi chủ động tối ưu có sẵn (ghim danh bạ, copy sẵn STK, lưu mẫu chuyển tiền) hoặc từng quên/trì hoãn thanh toán vì ngại thao tác lúc bận. | Người dùng không dùng bất kỳ workaround nào vì quy trình hiện tại đã đủ mượt; việc trì hoãn (nếu có) đến từ lý do khác như quên, chưa có tiền hoặc lỗi mạng. |
+| 3 *(Câu hỏi "đáng sợ")* | **Phân biệt Pain A vs. Pain B (Thao tác vs. Độ an tâm):** Trong một giao dịch thực tế, đâu mới là phần khiến người dùng tốn công nhất — việc **nhập liệu thủ công (A)** hay việc **xác minh đúng người/số tiền để tránh chuyển nhầm (B)**? | Phần lớn thời gian và sự chú ý dồn vào việc tìm tên/STK, gõ số tiền và lời nhắn lặp đi lặp lại dù đã nắm chắc thông tin. | Phần lớn thời gian nằm ở việc nhắn tin hỏi lại số tiền/STK, dò từng chữ số để tránh chuyển nhầm, và họ cố tình làm chậm để kiểm tra kỹ (bác bỏ Pain A, nghiêng về Pain B). |
+
+---
+
+### 3.2. Kịch bản phỏng vấn
+
+* **Tiêu chí tuyển người:** Người đã chuyển tiền cho bạn bè hoặc người thân bằng ví điện tử hoặc app ngân hàng trong vòng **7 ngày** gần đây.
+* **Recruitment check:**
+  > "Trong vòng 7 ngày qua, bạn có thực hiện giao dịch chuyển tiền nào cho bạn bè hoặc người thân qua ví điện tử hay app ngân hàng không? Lần gần nhất là vào hôm nào vậy?"
+* **Lời mở đầu (Không nhắc solution/feature + Xin phép ghi âm):**
+  > "Chào bạn, tụi mình đang làm một bài nghiên cứu nhỏ để tìm hiểu về thói quen và trải nghiệm thực tế khi mọi người chuyển tiền cho bạn bè, người thân qua điện thoại. Buổi trò chuyện này không có câu trả lời đúng hay sai, tụi mình chỉ muốn nghe lại câu chuyện thực tế bạn đã trải qua thôi. Để tiện ghi chép lại chính xác và không bỏ sót ý, mình xin phép ghi âm lại cuộc trao đổi này nhé? Bản ghi chỉ dùng nội bộ cho việc học tập của nhóm và hoàn toàn không chia sẻ công khai."
+* **Story opener:**
+  > "Bạn kể cho mình nghe chi tiết về **lần gần nhất** bạn chuyển tiền cho bạn bè hoặc người thân qua ví điện tử hoặc app ngân hàng nhé — lúc đó bạn đang ở đâu, đang làm gì và vì sao cần chuyển khoản tiền đó?"
+
+* **3 Câu hỏi chính (Nối với Big 3):**
+  1. **[Nối với Điều cần học 1 — Bối cảnh & Trình tự thao tác]:**
+     > "Từ lúc mở điện thoại lên đến khi bấm xác nhận chuyển tiền thành công ở lần đó, bạn đã thao tác qua những bước nào? Có bước nào khiến bạn thấy vướng hoặc làm gián đoạn việc bạn đang làm lúc đó không?"
+  2. **[Nối với Điều cần học 2 — Workaround & Hậu quả]:**
+     > "Trước đây đã có lần nào bạn định chuyển tiền cho người quen mà phải tạm dừng lại, để sau mới chuyển, hoặc phải dùng mẹo gì đó để đỡ mất công thao tác chưa? Kể mình nghe một lần cụ thể gần đây nhất nhé."
+  3. **[Nối với Điều cần học 3 ("Đáng sợ") — Phân biệt Thao tác (A) vs. Xác minh/An tâm (B)]:**
+     > "Trong lần giao dịch vừa kể, phần nào khiến bạn tốn nhiều thời gian hoặc phải để tâm nhất: việc tìm người nhận và nhập thông tin, hay việc kiểm tra lại xem đã đúng người, đúng số tiền chưa?"
+
+* **Probe bank (Dùng để đào sâu câu chuyện):**
+  * "Lúc đó chuyện gì xảy ra tiếp theo?"
+  * "Bạn đã làm gì ngay lúc đó?"
+  * "Vì sao bạn lại chọn cách làm đó?"
+  * "Phần nào khiến bạn thấy mất thời gian hoặc khó chịu nhất?"
+  * "Bạn đã thử cách nào khác cho những lần chuyển tương tự chưa?"
+  * "Việc chậm lại / để sau đó có kéo theo hậu quả gì không (ví dụ quên luôn hay bạn bè phải nhắc)?"
+  * "Lần gần nhất trước đó bạn gặp tình huống tương tự là khi nào?"
+
+* **Ba phản xạ điều hướng:**
+  * **Lời khen → Deflect:** Cảm ơn ngắn gọn, không đào sâu, quay lại hỏi việc họ đang làm thực tế (*"Cảm ơn bạn, vậy quay lại giao dịch hôm trước thì lúc đó bạn đã xử lý bước đó như thế nào?"*).
+  * **Câu chung chung / lời hứa tương lai → Anchor:** *"Lần gần nhất chuyện đó xảy ra với bạn là khi nào? Lúc đó cụ thể ra sao?"*
+  * **Ý tưởng / Feature request → Dig:** *"Điều đó sẽ giúp bạn giải quyết được vướng mắc gì? Hiện tại khi chưa có cách đó thì bạn đang xoay xở ra sao?"*
+
+---
+
 > Các hướng này chỉ được ghi nhận để tránh đóng khung vấn đề theo directive ban đầu, chưa phải quyết định triển khai và không được pitch trong buổi phỏng vấn.
 
 ---
 
-## 3. AI Support Log
