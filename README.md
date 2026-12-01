@@ -141,4 +141,4 @@
 > Các hướng này chỉ được ghi nhận để tránh đóng khung vấn đề theo directive ban đầu, chưa phải quyết định triển khai và không được pitch trong buổi phỏng vấn.
 
 ---
-
+## AI Support log
