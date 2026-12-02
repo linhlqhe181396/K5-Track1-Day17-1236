@@ -151,3 +151,17 @@
 | Hà Phan Đại Dương | Chặng 1 — Phân tích Solution → Evidence & Solution Parking Lot | Dùng AI gợi ý cách tách capability trung tính, viết 2 giả thuyết cạnh tranh (A & B) và brainstorm các hướng trong Parking Lot. | Ban đầu AI viết mô tả pain hơi dính dáng tới tính năng nhập liệu thông minh và gợi ý phần lớn giải pháp dùng AI. | Nhóm tự viết lại Pain A và Pain B theo hành vi thực tế của người dùng, đồng thời tự bổ sung 4 hướng giải quyết không dùng AI (QR, lối tắt, mẫu giao dịch, rút gọn màn hình). |
 | Lê Quang Linh | Chặng 2 — Xây dựng Conversation Guide | Dùng AI soạn khung câu hỏi phỏng vấn theo Big 3 và kịch bản luyện tập đóng vai Interviewee. | Một số câu hỏi nháp của AI hơi dài, dễ khiến người được phỏng vấn trả lời chung chung ("thường thì...") thay vì kể sự kiện cụ thể. | Nhóm rút gọn câu hỏi, neo chặt vào *"lần gần nhất"* và bổ sung cụm phản xạ *Deflect / Anchor / Dig* để giữ đúng trọng tâm The Mom Test. |
 | Lê Quang Linh | Chặng 3 & 4 — Bóc tách Interview Record & rà soát báo cáo | Dùng AI hỗ trợ tổng hợp bản ghi âm phỏng vấn thành bảng Interview Record và rà soát cấu trúc README.md. | AI có xu hướng diễn giải cảm xúc/suy nghĩ của người dùng gộp chung vào phần ghi chép hành vi. | Nhóm tự đối chiếu lại với băng ghi âm gốc, tách bạch rõ cột **Facts** (kèm exact quotes) khỏi phần **Diễn giải** của người phỏng vấn. |
+
+# K5-Track1-Day19-1236
+## 1. Khoá Hypothesis Problem
+**Hypothesis Problem nhóm làm tiếp**: Khi cần chuyển tiền cho bạn bè hoặc người thân bằng cách nhập thông tin giao dịch thủ công trên ví điện tử hoặc ứng dụng ngân hàng, người dùng gặp khó khăn trong việc đảm bảo chuyển đúng người và đúng số tiền bởi vì thông tin người nhận có thể trùng tên và số tiền dễ bị nhập nhầm chữ số, dẫn đến mất thêm thời gian kiểm tra, phải thực hiện lại thao tác hoặc phát sinh giao dịch sai.
+
+**Bằng chứng:**
+- Đã xảy ra tình trạng chuyển nhầm người: “Rồi nhiều khi mà có những người bạn mà tên giống nhau ấy thì mình còn bị chuyển nhầm nữa.”
+- Đã xảy ra tình trạng chuyển sai số tiền: “Có khi là chuyển thì bị chuyển thiếu, chuyển thừa. Ví dụ phải đếm lại số 0 nhưng mà chuyển đúng 500 như thế hay chuyển 5 triệu.”
+- Cả hai người tham gia đều có hành vi kiểm tra lại số tiền trước khi xác nhận giao dịch. Trong đó, một người phải đếm lại các chữ số 0 và dò tên người nhận để tránh sai sót.
+
+**Ẩn số then chốt chưa được chứng minh**
+- Khó khăn trong việc xác định người nhận và số tiền có xảy ra thường xuyên và đủ nghiêm trọng đối với nhóm người dùng mục tiêu hay không?
+- Các phương thức hiện tại như quét QR và danh sách người nhận gần đây đã giải quyết vấn đề ở mức nào?
+- Người dùng có thể phát hiện và sửa thông tin sai trên giao dịch được chuẩn bị sẵn mà không phải bỏ ra nhiều công sức kiểm tra hơn cách hiện tại hay không?
